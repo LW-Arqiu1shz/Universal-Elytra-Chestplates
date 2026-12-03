@@ -8,8 +8,7 @@
     "ElytraChestplateIconMixin",
     "UecItemStackRenderStateAccess",
     "UecLayerRenderStateAccess",
-    "WingsLayerElytraAssetMixin",
-    "ModListSearchMixin"
+    "WingsLayerElytraAssetMixin"
   ],
   "injectors": {
     "defaultRequire": 1
